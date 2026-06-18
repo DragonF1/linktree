@@ -99,7 +99,7 @@ export const sections: Section[] = [
     heading: "Other",
     links: [
       {
-        label: "Aura Proxy",
+        label: "Aura",
         url: "https://discord.gg/jvPqweaeC2",
         icon: "https://cdn.discordapp.com/icons/1033792063591944232/705108d38c8a6462d559d07d125aae37.webp?size=1024",
         description: "Custom Hypixel proxy server for displaying statistics and QOL features",
@@ -125,7 +125,7 @@ export const sections: Section[] = [
         label: "Aura",
         url: "https://aura-1d9.pages.dev/",
         icon: "https://cdn.discordapp.com/icons/1033792063591944232/705108d38c8a6462d559d07d125aae37.webp?size=1024",
-        description: "A Hypixel proxy server for displaying statistics and QOL features",
+        description: "The website for Aura",
       },
       {
         label: "Portfolio",
@@ -202,9 +202,9 @@ export const modServers: ModServer[] = [
     role: "Administrator",
     members: "~50",
     inviteUrl: "https://discord.gg/quXZxXVUNg",
-    accentColor: "#577E1A",
+    accentColor: "#06A9D6",
     iconUrl:
-      "https://cdn.discordapp.com/icons/1499278726855262328/a856bfc3a18fde47cb733b315fc4e81b.webp?size=1024",
+      "https://cdn.discordapp.com/icons/1499278726855262328/71f0dfbe4fb4a52d50ebc47060031163.webp?size=1024",
     since: "May, 2026",
   },
 ];
