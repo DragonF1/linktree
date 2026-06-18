@@ -89,7 +89,7 @@ export const sections: Section[] = [
       {
         label: "Trace",
         url: "https://discord.com/oauth2/authorize?client_id=1465236186623639594",
-        icon: "https://cdn.discordapp.com/attachments/1092081566655725650/1508742832813506632/T_Mono_NoBG.png?ex=6a16a5c2&is=6a155442&hm=b4c9e3a0fa492f818b555886dbeed5e94384129f559642deaec3be0c46ae0fc4&",
+        icon: "https://cdn.discordapp.com/attachments/1092081566655725650/1508742832813506632/T_Mono_NoBG.png?ex=6a344f82&is=6a32fe02&hm=3b972c5f2218672fde5e421343e2054b840d531355dabb5975dadac45202b59c&",
         description: "A Hytale username searching tool & tracker",
       },
     ],
@@ -120,6 +120,12 @@ export const sections: Section[] = [
         url: "https://texdex.net",
         icon: "https://cdn.discordapp.com/icons/878684571972009984/b34a8733a4c76fd14b43e2697fb845cf.webp?size=1024",
         description: "The website for TexDex",
+      },
+      {
+        label: "Aura",
+        url: "https://aura-1d9.pages.dev/",
+        icon: "https://cdn.discordapp.com/icons/1033792063591944232/705108d38c8a6462d559d07d125aae37.webp?size=1024",
+        description: "A Hypixel proxy server for displaying statistics and QOL features",
       },
       {
         label: "Portfolio",
@@ -159,7 +165,7 @@ export const modServers: ModServer[] = [
     accentColor: "#1D0334",
     iconUrl:
       "https://cdn.discordapp.com/icons/555932873798975568/a_19519026d0d1e8f09b3841e13fd3c6ed.webp?size=1024&animated=true",
-    since: "2025",
+    since: "March, 2025",
   },
   {
     name: "Badlion Client",
@@ -169,7 +175,7 @@ export const modServers: ModServer[] = [
     accentColor: "#37B4D7",
     iconUrl:
       "https://cdn.discordapp.com/icons/147213712871129088/a_248b697fa6f8675d507c18b7ffd79aa2.webp?size=1024&animated=true",
-    since: "2023",
+    since: "May, 2023",
   },
   {
     name: "HyClash",
@@ -179,19 +185,29 @@ export const modServers: ModServer[] = [
     accentColor: "#E1BE7D",
     iconUrl:
       "https://cdn.discordapp.com/icons/1440126767166656578/e34fe696e983fd4d5cb8f3bbe803adc3.webp?size=1024",
-    since: "2025",
+    since: "December, 2025",
   },
   {
     name: "Swuab's Optimizations",
-    role: "CHRO",
+    role: "Administrator",
     members: "1k+",
     inviteUrl: "https://discord.gg/swuabsoptimizations",
     accentColor: "#3E69C2",
     iconUrl:
       "https://cdn.discordapp.com/icons/1288325153289408634/cebe666340db8847fae13b1febefb2f4.webp?size=1024",
-    since: "2024",
+    since: "Feburary, 2024",
+  },
+  {
+    name: "Ominous Client",
+    role: "Administrator",
+    members: "~50",
+    inviteUrl: "https://discord.gg/quXZxXVUNg",
+    accentColor: "#577E1A",
+    iconUrl:
+      "https://cdn.discordapp.com/icons/1499278726855262328/a856bfc3a18fde47cb733b315fc4e81b.webp?size=1024",
+    since: "May, 2026",
   },
 ];
 
 // ── Footer ────────────────────────────────────
-export const lastUpdated = "May 2026";
+export const lastUpdated = "June 2026";
