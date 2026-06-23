@@ -160,7 +160,7 @@ export const modServers: ModServer[] = [
   {
     name: "Lunar Client",
     role: "Staff",
-    members: "900k+",
+    members: "1m+",
     inviteUrl: "https://discord.gg/lunarclient",
     accentColor: "#1D0334",
     iconUrl:
