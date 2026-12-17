@@ -30,7 +30,8 @@ export const profile = {
   name: "@dragonf1",
   userIcon:
     "https://cdn.discordapp.com/avatars/1005896490138484917/a_2acaf963885de681774f2441e39be9bf.webp?size=1024&animated=true",
-  tagline: "i like to make discord bots and other things on the internet",
+  tagline:
+    "software developer making discord bots, mods, and web apps. i also help run and moderate a few big gaming communities. here's where all my projects and links live.",
   yearsActive: 4,
 };
 
@@ -109,13 +110,23 @@ export const sections: Section[] = [
       {
         label: "Bedwars Achivements Mod",
         url: "",
-        description: "Adds custom achivements to Bedwars",
+        description: "Adds custom achivements to Bedwars (ded project lowkey)",
       },
       {
         label: "AI Usage Bar",
         url: "https://github.com/DragonF1/AIUsageBar",
         icon: aiUsageBarIcon,
         description: "macOS menu bar app for Claude Code and Antigravity usage and cost",
+      },
+      {
+        label: "Aura Autoclicker",
+        url: "https://github.com/DragonF1/aura-autoclicker",
+        description: "Native macOS auto clicker built with SwiftUI and AppKit",
+      },
+      {
+        label: "My Discord Bots",
+        url: "https://github.com/DragonF1/my-discord-bots",
+        description: "Collection of Discord bots I've built",
       },
     ],
   },
@@ -137,9 +148,9 @@ export const sections: Section[] = [
       },
       {
         label: "Portfolio",
-        url: "",
+        url: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
         icon: "",
-        description: "My full portfolio, maybe i will add the link here one day",
+        description: "My professional portfolio....... maybe ;)",
       },
     ],
   },
@@ -168,7 +179,7 @@ export const modServers: ModServer[] = [
   {
     name: "Lunar Client",
     role: "Staff",
-    members: "1m+",
+    members: "1.2m+",
     inviteUrl: "https://discord.gg/lunarclient",
     accentColor: "#1D0334",
     iconUrl:

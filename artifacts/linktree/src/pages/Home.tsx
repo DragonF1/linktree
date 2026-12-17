@@ -197,7 +197,7 @@ export default function Home() {
           <div className="sidebar-sticky">
             <p style={{ fontSize: "12px", marginBottom: "16px" }}>
               <span style={{ color: "var(--accent-hash)" }}>##</span>{" "}
-              <span style={{ color: "var(--fg-mid)" }}>Mod Experience</span>
+              <span style={{ color: "var(--fg-mid)" }}>Server Experience</span>
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: "10px" }}>
               {modServers.map((server, i) => (
