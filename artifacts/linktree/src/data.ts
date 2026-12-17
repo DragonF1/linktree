@@ -129,17 +129,17 @@ export const sections: Section[] = [
         label: "Deci Audio",
         url: "",
         icon: deciIcon,
-        description: "macOS menu bar per-app volume mixer and 10-band EQ",
+        description: "macOS per-app & Chrome tab volume mixer, 10-band EQ, and multi-device audio routing",
         details:
-          "A macOS menu bar audio utility featuring per-app volume mixing and a 10-band equalizer.",
+          "A native macOS menu bar audio engine with per-app volume, up to 4x gain boost, 10-band EQ, ISO 226 loudness compensation, multi-device output, DDC monitor volume, and a Chrome extension for per-tab audio control.",
       },
       {
         label: "Deci Music",
         url: "",
         icon: deciIcon,
-        description: "Native macOS YouTube Music player",
+        description: "Native macOS menu bar YouTube Music client with DJ mixing, auto-mix, and offline downloads",
         details:
-          "A native macOS music player built around YouTube Music with lightweight desktop controls.",
+          "A full native macOS menu bar YouTube Music player featuring auto-mixing and a full suite of DJ-style manual mixing controls, plus library & queue management, autoplay radio, offline downloads, automatic Genre EQ curves, global hotkeys, and session resume.",
       },
       {
         label: "BambuBar",
