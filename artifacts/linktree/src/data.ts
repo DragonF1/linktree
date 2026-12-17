@@ -41,7 +41,7 @@ export const profile = {
   userIcon:
     "https://cdn.discordapp.com/avatars/1005896490138484917/a_2acaf963885de681774f2441e39be9bf.webp?size=1024&animated=true",
   tagline:
-    "software developer making discord bots, mods, and web apps. i also help run and moderate a few big gaming communities. here's where all my projects and links live.",
+    "software developer building macOS apps, discord bots, and web apps. i also do commissioned websites and help run a few large gaming communities. here's where all my projects and links live.",
   yearsActive: 4,
 };
 
