@@ -1,5 +1,6 @@
+import { useEffect, useRef, useState } from "react";
 import { profile, sections, modServers, lastUpdated } from "../data";
-import type { ModServer } from "../data";
+import type { LinkItem, ModServer } from "../data";
 import { toast } from "sonner";
 
 function ServerIcon({ server }: { server: ModServer }) {
@@ -89,6 +90,19 @@ function ModCard({ server }: { server: ModServer }) {
 }
 
 export default function Home() {
+  const [activeModal, setActiveModal] = useState<LinkItem | null>(null);
+  const dialogRef = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    const dialog = dialogRef.current;
+    if (!dialog) return;
+    if (activeModal && !dialog.open) {
+      dialog.showModal();
+    } else if (!activeModal && dialog.open) {
+      dialog.close();
+    }
+  }, [activeModal]);
+
   return (
     <div className="page-outer">
       <div className="page-columns">
@@ -150,7 +164,10 @@ export default function Home() {
                         target={link.url && !link.url.startsWith("mailto:") ? "_blank" : undefined}
                         rel="noopener noreferrer"
                         onClick={(e) => {
-                          if (!link.url) {
+                          if (link.details) {
+                            e.preventDefault();
+                            setActiveModal(link);
+                          } else if (!link.url) {
                             e.preventDefault();
                             toast("This is private");
                           }
@@ -207,6 +224,45 @@ export default function Home() {
           </div>
         </aside>
       </div>
+
+      <dialog
+        ref={dialogRef}
+        className="project-modal"
+        onClose={() => setActiveModal(null)}
+        onClick={(e) => {
+          if (e.target === dialogRef.current) setActiveModal(null);
+        }}
+      >
+        {activeModal && (
+          <div>
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: "10px" }}>
+              <span style={{ color: "var(--fg-dim)", fontSize: "12px" }}>// private project</span>
+              <button
+                type="button"
+                onClick={() => setActiveModal(null)}
+                aria-label="Close modal"
+                style={{
+                  background: "transparent",
+                  border: "none",
+                  color: "var(--fg-dim)",
+                  fontFamily: "var(--font-mono)",
+                  fontSize: "12px",
+                  cursor: "pointer",
+                  padding: "2px 4px",
+                }}
+              >
+                [esc]
+              </button>
+            </div>
+            <p style={{ color: "var(--fg-bright)", fontSize: "15px", fontWeight: 600, marginBottom: "8px" }}>
+              {activeModal.label}
+            </p>
+            <p style={{ color: "var(--fg)", fontSize: "13px", lineHeight: "1.6" }}>
+              {activeModal.details}
+            </p>
+          </div>
+        )}
+      </dialog>
     </div>
   );
 }

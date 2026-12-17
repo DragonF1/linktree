@@ -1,10 +1,20 @@
 import aiUsageBarIcon from "./assets/ai-usage-bar.png";
+import auraAutoclickerIcon from "./assets/aura-autoclicker.png";
+import bambubarIcon from "./assets/bambubar.png";
+import deciIcon from "./assets/deci.png";
+import gifRecordIcon from "./assets/gif-record.png";
+import jotIcon from "./assets/jot.png";
+import kazyTransportIcon from "./assets/kazy-transport.svg";
+import repoShelfIcon from "./assets/repo-shelf.png";
+import traceIcon from "./assets/trace.png";
+import utilityBarIcon from "./assets/utility-bar.png";
 
 export interface LinkItem {
   label: string;
   url: string;
   description?: string;
   icon?: string;
+  details?: string;
 }
 
 export interface Section {
@@ -37,24 +47,6 @@ export const profile = {
 
 // ── Link sections ─────────────────────────────
 export const sections: Section[] = [
-  {
-    id: "discord-servers",
-    heading: "Discord Servers",
-    links: [
-      {
-        label: "TexDex",
-        url: "https://discord.gg/R8NhzF2JgT",
-        icon: "https://cdn.discordapp.com/icons/878684571972009984/b34a8733a4c76fd14b43e2697fb845cf.webp?size=1024",
-        description: "Minecraft texture pack creating & searching tool",
-      },
-      {
-        label: "Aura",
-        url: "https://discord.gg/jvPqweaeC2",
-        icon: "https://cdn.discordapp.com/icons/1033792063591944232/705108d38c8a6462d559d07d125aae37.webp?size=1024",
-        description: "Custom Hypixel proxy server for displaying statistics and QOL features",
-      },
-    ],
-  },
   {
     id: "bots",
     heading: "Discord Bots",
@@ -92,8 +84,78 @@ export const sections: Section[] = [
       {
         label: "Trace",
         url: "https://discord.com/oauth2/authorize?client_id=1465236186623639594",
-        icon: "https://cdn.discordapp.com/attachments/1092081566655725650/1508742832813506632/T_Mono_NoBG.png?ex=6a344f82&is=6a32fe02&hm=3b972c5f2218672fde5e421343e2054b840d531355dabb5975dadac45202b59c&",
+        icon: traceIcon,
         description: "A Hytale username searching tool & tracker",
+      },
+    ],
+  },
+  {
+    id: "private-projects",
+    heading: "Private Projects",
+    links: [
+      {
+        label: "Jot",
+        url: "",
+        icon: jotIcon,
+        description: "Native macOS notes app",
+        details:
+          "A native macOS notes app built for fast, keyboard-first writing and organizing local notes.",
+      },
+      {
+        label: "Repo Shelf",
+        url: "",
+        icon: repoShelfIcon,
+        description: "Personal local GitHub UI living in the macOS menu bar",
+        details:
+          "A lightweight macOS menu bar utility for browsing local git repositories, checking branch status, and jumping straight into projects.",
+      },
+      {
+        label: "Utility Bar",
+        url: "",
+        icon: utilityBarIcon,
+        description: "Native macOS menu bar system monitor for Apple Silicon",
+        details:
+          "A native Apple Silicon menu bar monitor showing live CPU, memory, and system metrics at a glance.",
+      },
+      {
+        label: "GIF Record",
+        url: "",
+        icon: gifRecordIcon,
+        description: "macOS menu bar screen recorder for GIF, MP4, and MOV",
+        details:
+          "A minimal macOS menu bar screen recorder that captures any region of the screen and exports to GIF, MP4, or MOV.",
+      },
+      {
+        label: "Deci Audio",
+        url: "",
+        icon: deciIcon,
+        description: "macOS menu bar per-app volume mixer and 10-band EQ",
+        details:
+          "A macOS menu bar audio utility featuring per-app volume mixing and a 10-band equalizer.",
+      },
+      {
+        label: "Deci Music",
+        url: "",
+        icon: deciIcon,
+        description: "Native macOS YouTube Music player",
+        details:
+          "A native macOS music player built around YouTube Music with lightweight desktop controls.",
+      },
+      {
+        label: "BambuBar",
+        url: "",
+        icon: bambubarIcon,
+        description: "macOS menu bar app for monitoring live Bambu Lab 3D prints across all printers",
+        details:
+          "A macOS menu bar companion for Bambu Lab 3D printers that displays live print progress, temperatures, and status.",
+      },
+      {
+        label: "Aura Autoclicker",
+        url: "",
+        icon: auraAutoclickerIcon,
+        description: "Native macOS auto clicker built with SwiftUI and AppKit",
+        details:
+          "A native macOS auto clicker built with SwiftUI and AppKit.",
       },
     ],
   },
@@ -119,11 +181,6 @@ export const sections: Section[] = [
         description: "macOS menu bar app for Claude Code and Antigravity usage and cost",
       },
       {
-        label: "Aura Autoclicker",
-        url: "https://github.com/DragonF1/aura-autoclicker",
-        description: "Native macOS auto clicker built with SwiftUI and AppKit",
-      },
-      {
         label: "My Discord Bots",
         url: "https://github.com/DragonF1/my-discord-bots",
         description: "Collection of Discord bots I've built",
@@ -145,6 +202,18 @@ export const sections: Section[] = [
         url: "https://aura-1d9.pages.dev/",
         icon: "https://cdn.discordapp.com/icons/1033792063591944232/705108d38c8a6462d559d07d125aae37.webp?size=1024",
         description: "The website for Aura",
+      },
+      {
+        label: "Kazy Home Services",
+        url: "https://kazyhomeservices.com/",
+        icon: kazyTransportIcon,
+        description: "Commissioned website for Kazy Home Services",
+      },
+      {
+        label: "Kazy Transport Services",
+        url: "https://kazytransportservices.com/",
+        icon: kazyTransportIcon,
+        description: "Commissioned website for Kazy Transport Services",
       },
       {
         label: "Portfolio",
@@ -219,4 +288,4 @@ export const modServers: ModServer[] = [
 ];
 
 // ── Footer ────────────────────────────────────
-export const lastUpdated = "September 2026";
+export const lastUpdated = "November 2026";

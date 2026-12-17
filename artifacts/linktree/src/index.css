@@ -142,3 +142,20 @@ a {
     display: none;
   }
 }
+
+.project-modal {
+  margin: auto;
+  background: var(--bg-surface);
+  color: var(--fg);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 20px 22px;
+  max-width: 420px;
+  width: calc(100% - 32px);
+  font-family: var(--font-mono);
+}
+
+.project-modal::backdrop {
+  background: rgba(0, 0, 0, 0.72);
+  backdrop-filter: blur(2px);
+}
