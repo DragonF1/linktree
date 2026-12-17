@@ -1,3 +1,5 @@
+import aiUsageBarIcon from "./assets/ai-usage-bar.png";
+
 export interface LinkItem {
   label: string;
   url: string;
@@ -81,10 +83,10 @@ export const sections: Section[] = [
         description: "The main bot used in the HyClash server",
       },
       {
-        label: "Swuab's Optimizations",
+        label: "ReRouted",
         url: "",
-        icon: "https://cdn.discordapp.com/icons/1288325153289408634/cebe666340db8847fae13b1febefb2f4.webp?size=1024",
-        description: "The main bot used in Swuab's Optimizations server",
+        icon: "https://cdn.discordapp.com/icons/1288325153289408634/83dffd5f9c676cc1c4707f75840c9bbc.webp?size=1024",
+        description: "The main bot used in the ReRouted server",
       },
       {
         label: "Trace",
@@ -108,6 +110,12 @@ export const sections: Section[] = [
         label: "Bedwars Achivements Mod",
         url: "",
         description: "Adds custom achivements to Bedwars",
+      },
+      {
+        label: "AI Usage Bar",
+        url: "https://github.com/DragonF1/AIUsageBar",
+        icon: aiUsageBarIcon,
+        description: "macOS menu bar app for Claude Code and Antigravity usage and cost",
       },
     ],
   },
@@ -188,26 +196,16 @@ export const modServers: ModServer[] = [
     since: "December, 2025",
   },
   {
-    name: "Swuab's Optimizations",
+    name: "ReRouted",
     role: "Administrator",
     members: "1k+",
-    inviteUrl: "https://discord.gg/swuabsoptimizations",
+    inviteUrl: "https://discord.gg/GGEmHuwest",
     accentColor: "#3E69C2",
     iconUrl:
-      "https://cdn.discordapp.com/icons/1288325153289408634/cebe666340db8847fae13b1febefb2f4.webp?size=1024",
+      "https://cdn.discordapp.com/icons/1288325153289408634/83dffd5f9c676cc1c4707f75840c9bbc.webp?size=1024",
     since: "Feburary, 2024",
-  },
-  {
-    name: "Ominous Client",
-    role: "Administrator",
-    members: "~50",
-    inviteUrl: "https://discord.gg/quXZxXVUNg",
-    accentColor: "#06A9D6",
-    iconUrl:
-      "https://cdn.discordapp.com/icons/1499278726855262328/71f0dfbe4fb4a52d50ebc47060031163.webp?size=1024",
-    since: "May, 2026",
   },
 ];
 
 // ── Footer ────────────────────────────────────
-export const lastUpdated = "June 2026";
+export const lastUpdated = "September 2026";
